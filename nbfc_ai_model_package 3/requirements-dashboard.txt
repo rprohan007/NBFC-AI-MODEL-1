@@ -1,0 +1,4 @@
+# Streamlit UI only. Pulls in pyarrow, which has no wheel for old macOS x86_64.
+# Use this on Streamlit Community Cloud / Linux, NOT on the Big Sur Mac.
+-r requirements-core.txt
+streamlit>=1.30.0
